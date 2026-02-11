@@ -40,7 +40,10 @@ const _sfc_main = defineComponent({
         fill: "none",
         stroke: "currentColor",
         "stroke-width": props.thickness,
-        "stroke-miterlimit": "10"
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round", 
+        "stroke-dasharray": "94.2",
+        "stroke-dashoffset": "23.55"
       })
     ]);
   }
